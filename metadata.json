@@ -1,0 +1,6 @@
+{
+  "name": "Pet Shop - Cadastro e Gestão de Pets",
+  "description": "Sistema de cadastro de animais de estimação para pet shop com controle de visitas, serviços, preços unitários e cálculo do valor total, integrado ao Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
